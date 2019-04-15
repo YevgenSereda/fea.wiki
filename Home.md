@@ -1,1 +1,1 @@
-Welcome to the fea wiki!
+![](http://garevna.pp.ua/buttons/html-css.png)
