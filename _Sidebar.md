@@ -20,6 +20,7 @@ ____________________________________________________________________
     * [:briefcase: Пример](https://docs.google.com/document/d/1quwMHrOCWNghyy8d9NX3HFSQ_iNZvWQbswaGAYUdrrE/edit)
     * [![demo][demo] demo](https://docs.google.com/presentation/d/e/2PACX-1vSur7pSKAx2SevO16KcpukTSYEspPh29SzfsBK7Bb5OuViCElq3s9QWxzHacr5fbEXuSGj-QDa3t1wk/pub?start=true&loop=true&delayms=60000)
     * [![demo][demo] Мета-теги](https://docs.google.com/presentation/d/e/2PACX-1vR4e8sPRu9E7idA5uJ1Z87uvay-FJL3FfgU442zI84Dx4tNxdI9pNNffjvbgEpO7TLP_rYEWnuyEvFw/pub?start=true&loop=true&delayms=60000)
+    * [Навигация по странице](http://garevna.pp.ua/html-css/module-06/refs_inner.html)
 * [:briefcase: Homework](hw-01)
 
 ___________________________________________________________
@@ -50,17 +51,6 @@ ___________________________________________________________
 
 #### Занятие 4
 
-* [Элементы форм](form-elements)
-* [Навигация по странице](http://garevna.pp.ua/html-css/module-06/refs_inner.html)
-* [Атрибут **`transition`**](CSS-transition)
-* [Атрибут **`tranform`**](CSS-tranform)
-    * [:briefcase: Упражнение](http://garevna.pp.ua/html-css/module-10/transform.html)
-* [:briefcase: Homework](hw-04)
-
-___________________________________________________________
-
-#### Занятие 5
-
 * [Flexbox](CSS-flex)
     * [Как работает Flexbox](https://tproger.ru/translations/how-css-flexbox-works/)
     * [<img src="https://flexboxfroggy.com/images/frog-red.svg" height="20"/> Flexbox Froggy](https://flexboxfroggy.com/#ru)
@@ -68,31 +58,35 @@ ___________________________________________________________
 
 ___________________________________________________________
 
-#### Занятие 6
+#### Занятие 5
 
 * [Адаптивная верстка](adaptive)
 * [:coffee: @media ( *aspect-ratio* )](https://plnkr.co/edit/NlOu23j2VKIh2oqimlkj?p=preview)
 * [Компонентная верстка](components)
 * [:briefcase: Homework](hw-06)
 
+___________________________________________________________
+
+#### Занятие 6
+
+* [Атрибут **`transition`**](CSS-transition)
+* [Атрибут **`tranform`**](CSS-tranform)
+    * [:briefcase: Упражнение](http://garevna.pp.ua/html-css/module-10/transform.html)
+* [:briefcase: Homework](hw-04)
+
 ____________________________________________________________
 
 #### Занятие 7
 
-* [Grid Layout](https://developer.mozilla.org/ru/docs/Web/CSS/CSS_Grid_Layout/Basic_Concepts_of_Grid_Layout)
-* [Guide to Grid](https://css-tricks.com/snippets/css/complete-guide-grid/)
-* [jQuery](https://docs.google.com/forms/d/e/1FAIpQLSfgd_u7MwbYGBgLptR7OFKb0x65-_JgA4OblCPWcmfYPNRwqQ/viewform)
+* [Элементы форм](form-elements)
+* [SVG](svg-sample-01)
 * [:briefcase: Homework](hw-07)
 
 ____________________________________________________________
 
 #### Занятие 8
 
-* [Препроцессоры CSS](preprocessors)
-* [<img src="https://sass-scss.ru/assets/img/logos/logo.svg" height="20"/>](https://sass-scss.ru/guide/)
-* [<img width="70px" src="http://icecream.me/uploads/2f3b59bc089f7b32ce107dd793fabe6b.png">](https://www.sassmeister.com/)
-* [SVG](https://www.w3schools.com/CSS/css_grid.asp)
-    * [![cap-20] 1](svg-sample-01)
+* [Введение в Bootstrap](https://getbootstrap.com/)
 * [:briefcase: Homework](hw-08)
 
 ____________________________________________________________
