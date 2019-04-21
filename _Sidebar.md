@@ -67,7 +67,7 @@ ___________________________________________________________
 * [Адаптивная верстка](adaptive)
 * [:coffee: @media ( *aspect-ratio* )](https://plnkr.co/edit/NlOu23j2VKIh2oqimlkj?p=preview)
 * [Компонентная верстка](components)
-* [:briefcase: Homework](hw-06)
+* [:briefcase: Homework](hw-05)
 
 ___________________________________________________________
 
