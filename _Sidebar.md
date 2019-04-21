@@ -58,7 +58,7 @@ ___________________________________________________________
 * [Flexbox](CSS-flex)
     * [Как работает Flexbox](https://tproger.ru/translations/how-css-flexbox-works/)
     * [<img src="https://flexboxfroggy.com/images/frog-red.svg" height="20"/> Flexbox Froggy](https://flexboxfroggy.com/#ru)
-* [:briefcase: Homework](hw-05)
+* [:briefcase: Homework](hw-04)
 
 ___________________________________________________________
 
