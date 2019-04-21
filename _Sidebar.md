@@ -46,6 +46,9 @@ ___________________________________________________________
 * [Позиционирование](position)
     * [:coffee: **`z-index`**](https://plnkr.co/edit/KFberXWJJaw1f3TAFrEH?p=preview)
 * [![demo][demo] Списки](https://docs.google.com/presentation/d/e/2PACX-1vTmbtbUXJxIoyGvoOkB4PG6x_okw6pwqSCz8f7XgpVJWixz1e16jJypwcDAz7yxnXDtxlwxvn3SHYcM/pub?start=true&loop=true&delayms=60000)
+* [Атрибут **`transition`**](CSS-transition)
+* [Атрибут **`tranform`**](CSS-tranform)
+    * [:briefcase: Упражнение](http://garevna.pp.ua/html-css/module-10/transform.html)
 * [:briefcase: Homework](hw-03)
 
 ___________________________________________________________
@@ -70,25 +73,17 @@ ___________________________________________________________
 
 #### Занятие 6
 
-* [Атрибут **`transition`**](CSS-transition)
-* [Атрибут **`tranform`**](CSS-tranform)
-    * [:briefcase: Упражнение](http://garevna.pp.ua/html-css/module-10/transform.html)
+* [Элементы форм](form-elements)
+* [SVG](svg-sample-01)
 * [:briefcase: Homework](hw-04)
 
 ____________________________________________________________
 
 #### Занятие 7
 
-* [Элементы форм](form-elements)
-* [SVG](svg-sample-01)
+* [Введение в Bootstrap](https://getbootstrap.com/)
 * [:briefcase: Homework](hw-07)
 
-____________________________________________________________
-
-#### Занятие 8
-
-* [Введение в Bootstrap](https://getbootstrap.com/)
-* [:briefcase: Homework](hw-08)
 
 ____________________________________________________________
 
