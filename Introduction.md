@@ -308,8 +308,6 @@ DOCTYPE отвечает за корректное отображение веб
 
 
 ***
-###### [w3schools](https://www.w3schools.com/)
-###### [html5book](https://html5book.ru/)
 
 ### Где еще можно почитать:
 -   [https://webdesign-master.ru/blog/html-css/4.html](https://webdesign-master.ru/blog/html-css/4.html) 
