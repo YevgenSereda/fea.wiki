@@ -51,9 +51,9 @@ span {vertical-align: bottom;}
 
 ***
 
-## ![ico20] Шрифты
+## :mortar_board: Шрифты
 
-### [![link-20] Google Fonts](https://fonts.google.com/)
+###  Google Fonts](https://fonts.google.com/)
 
 ##### Show fonts
 
@@ -67,7 +67,7 @@ span {vertical-align: bottom;}
 
 _____________________________________________________________________
 
-#### ![ico20] Google Fonts
+#### Google Fonts
 
 ```html
 <html>
