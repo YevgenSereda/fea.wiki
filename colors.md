@@ -7,7 +7,7 @@
 
 ```css
 p {
-  color: navyblue;
+  color: navy;
 }
 ```
 
