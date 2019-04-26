@@ -359,10 +359,10 @@ ________________________________________________________________________________
          height: 50px;
       }
       div:nth-child(odd) {
-         background-color: #00999990;
+         background-color: #009999;
       }
       div:nth-child(even) {
-         background-color: #99990090;
+         background-color: #999900;
       }
     </style>
   </head>
