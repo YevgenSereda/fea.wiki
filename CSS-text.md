@@ -51,6 +51,61 @@ span {vertical-align: bottom;}
 
 ***
 
+## ![ico20] Шрифты
+
+### [![link-20] Google Fonts](https://fonts.google.com/)
+
+##### Show fonts
+
+| <img src="https://github.com/garevna/wiki/blob/master/media/text-11-1.gif?raw=true" width="550"/> |
+|-|
+
+##### Select fonts
+
+| <img src="https://github.com/garevna/wiki/blob/master/media/text-11-2.gif?raw=true" width="550"/> |
+|-|
+
+_____________________________________________________________________
+
+#### ![ico20] Google Fonts
+
+```html
+<html>
+  <head>
+    <link href="https://fonts.googleapis.com/css?family=Cute+Font|Montserrat|Roboto" 
+          rel="stylesheet">
+    <style>
+        body {
+            font-family: Roboto;
+            font-size:16px;
+        }
+        h1 {
+            font-family: "Cute Font";
+            font-size: 3em;
+        }
+        h2 {
+            font-family: Montserrat;
+            font-size: 1.5em;
+        }
+    </style>
+  </head>
+  <body>
+    <h1>Google Fonts</h1>
+    <h2>Google Fonts</h2>
+    <p>Google Fonts Google Fonts Google Fonts 
+       Google Fonts Google Fonts Google Fonts 
+       Google Fonts Google Fonts Google Fonts
+    </p>
+  </body>
+</html>
+```
+
+| <img src="http://icecream.me/uploads/b69291f1d9a1dd84aafa34dd61e5c9a1.png" width="500" /> |
+|-|
+
+____________________________________________________________________________________________
+
+
 ### :mortar_board: Шрифты и единицы измерения
  
 CSS-шрифты — набор свойств для управления внешним видом текста веб-страниц.
