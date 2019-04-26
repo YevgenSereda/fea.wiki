@@ -30,9 +30,11 @@ ___________________________________________________________
 * [Каскадные таблицы стилей](CSS-selectors)
 * [Текст](CSS-text)
 * [Цвет](colors)
-* [Фон](CSS-fone)
-    * [:coffee: Multiply Background](https://jsbin.com/lezecaq/edit?html,output)
-    * [:coffee: Text  Background](https://codepen.io/garevna-the-bashful/pen/bJrrMQ?editors=1100)
+* [Атрибут `white-space`](white-space)
+* [Атрибут `overflow`](overflow)
+* [Атрибут `text-overflow`](text-overflow)
+    * [Visual Type Scale](https://type-scale.com/)
+* [:root & vars](root-and-css-variables)
 * [:briefcase: Homework](hw-02)
 
 ___________________________________________________________
