@@ -126,15 +126,7 @@ body {
     background: -webkit-linear-gradient(top, #059 0%, #5bf 40%, #f90 100%);
 ```
 
-<sup>и совсем уже извращенцам - для очень древних ишаков ( с 6-го по 9-ый )</sup>
-
-```css
-body {
-    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#059', endColorstr='#f90', GradientType=0 );
-}
-```
-
-![super-30] <sup>**Нормально**: для ишака 10+, мозиллы 16+, Chrome 26+, Opera 12+, Safari 7+</sup>
+![super-30] <sup>**Нормально**: для IE 10+, мозиллы 16+, Chrome 26+, Opera 12+, Safari 7+</sup>
 
 ```css
 body {
