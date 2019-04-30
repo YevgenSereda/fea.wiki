@@ -265,7 +265,7 @@ _____________________________________________________________________
     <p>Welcome</p>
     <p>Where are you from ?</p>
     <article>
-       <h3>Grid Layout</h3>
+       <p>Grid Layout</p>
        <p>Flex</p>
     </article>
     <p>Read more...</p>
