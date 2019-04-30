@@ -49,7 +49,8 @@ ___________________________________________________________
     * [![cap-20] **`z-index`**](https://plnkr.co/edit/KFberXWJJaw1f3TAFrEH?p=preview)
 * [![demo][demo] Списки](https://docs.google.com/presentation/d/e/2PACX-1vTmbtbUXJxIoyGvoOkB4PG6x_okw6pwqSCz8f7XgpVJWixz1e16jJypwcDAz7yxnXDtxlwxvn3SHYcM/pub?start=true&loop=true&delayms=60000)
 * [Свойство **`transition`**](CSS-transition)
-* [Свойство **`tranform`**](CSS-tranform)
+* [Свойство **`transform`**](CSS-tranform)
+* [Практика](https://drive.google.com/drive/folders/1HYNELpxdoikUhwvy1OL9Asx6-JpEUi1_?usp=sharing)
 * [:briefcase: Homework](hw-03)
 
 ___________________________________________________________
@@ -59,6 +60,7 @@ ___________________________________________________________
 * [Flexbox](CSS-flex)
     * [Как работает Flexbox](https://tproger.ru/translations/how-css-flexbox-works/)
     * [<img src="https://flexboxfroggy.com/images/frog-red.svg" height="20"/> Flexbox Froggy](https://flexboxfroggy.com/#ru)
+* [Практика](https://drive.google.com/drive/folders/1knMbXx_FhI2noKV7SFgjCDHcOohmVP4p?usp=sharing)
 * [:briefcase: Homework](hw-04)
 
 ___________________________________________________________
@@ -76,6 +78,8 @@ ___________________________________________________________
 
 * [Элементы форм](form-elements)
 * [SVG](svg-sample-01)
+* [Практика 1](https://drive.google.com/drive/folders/1C9gWXS7shEHkns8MXGRYNQ550incwJ2H?usp=sharing)
+* [Практика 2](https://drive.google.com/drive/folders/120l8hErimzTCjnYZKtyIERo3xmJrGsJT?usp=sharing)
 * [:briefcase: Homework](hw-06)
 
 ____________________________________________________________
