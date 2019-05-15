@@ -86,7 +86,7 @@ ____________________________________________________________
 
 #### Занятие 7
 
-* [Введение в Bootstrap](https://getbootstrap.com/)
+* [Введение в Bootstrap](Bootstrap)
 * [:briefcase: Homework](hw-07)
 
 
