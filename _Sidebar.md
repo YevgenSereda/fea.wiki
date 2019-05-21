@@ -87,6 +87,7 @@ ____________________________________________________________
 #### Занятие 7
 
 * [Введение в Bootstrap](Bootstrap)
+* [Практика](https://drive.google.com/drive/folders/1PUI2wJgsJYteRXdlN8j9l9R--Fl4rWJS?usp=sharing)
 * [:briefcase: Homework](hw-07)
 
 
